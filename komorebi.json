@@ -1,0 +1,168 @@
+{
+  "$schema": "https://raw.githubusercontent.com/LGUG2Z/komorebi/v0.1.40/schema.json",
+  "app_specific_configuration_path": "$Env:USERPROFILE/applications.json",
+  "window_hiding_behaviour": "Cloak",
+  "cross_monitor_move_behaviour": "Insert",
+  "default_workspace_padding": 6,
+  "default_container_padding": 6,
+  "border": true,
+  "border_width": 8,
+  "border_offset": -1,
+  "border_style": "System",
+  "border_colours": {
+    "single": "#42a5f5",
+    "stack": "#00a542",
+    "monocle": "#ff3399",
+    "unfocused": "#808080"
+  },
+  "theme": {
+    "palette": "Base16",
+    "name": "AtelierForest"
+  },
+  "animation": {
+    "enabled": true,
+    "duration": 150,
+    "fps": 60,
+    "style": "EaseInSine"
+  },
+  "ignore_rules": [
+    {
+      "kind": "Title",
+      "id": "Avast",
+      "matching_strategy": "Contains"
+    }
+  ],
+  "monitors": [
+    {
+     "workspaces": [
+        {
+          "name": "1.INET ",
+          "layout": "BSP",
+          "initial_workspace_rules": [
+            {
+              "id": "chrome.exe",
+              "kind": "Exe",
+              "matching_strategy": "Equals"
+            },
+            {
+              "id": "comet.exe",
+              "kind": "Exe",
+              "matching_strategy": "Equals"
+            },
+            {
+              "id": "msedge.exe",
+              "kind": "Exe",
+              "matching_strategy": "Equals"
+            }
+          ]
+        },
+        {
+          "name": "2.COMM",
+          "layout": "BSP",
+          "initial_workspace_rules": [
+            {
+              "id": "Outlook",
+              "kind": "Title",
+              "matching_strategy": "Equals"
+            },
+            {
+              "id": "WhatsApp",
+              "kind": "Title",
+              "matching_strategy": "Equals"
+            }
+          ]
+        },
+        {
+          "name": "3.OFFC",
+          "layout": "BSP",
+          "initial_workspace_rules": [
+            {
+              "id": "EXCEL.EXE",
+              "kind": "Exe",
+              "matching_strategy": "Equals"
+            },
+            {
+              "id": "WINWORD.EXE",
+              "kind": "Exe",
+              "matching_strategy": "Equals"
+            }
+          ]
+        },
+        {
+          "name": "4.PROD",
+          "layout": "BSP",
+          "initial_workspace_rules": [
+            {
+              "id": "Notion.exe",
+              "kind": "Exe",
+              "matching_strategy": "Equals"
+            },
+            {
+              "id": "Perplexity",
+              "kind": "Title",
+              "matching_strategy": "Equals"
+            }
+          ]
+        },
+        {
+          "name": "5.RSCH",
+          "layout": "BSP",
+          "initial_workspace_rules": [
+            {
+              "id": "Zotero.exe",
+              "kind": "Exe",
+              "matching_strategy": "Equals"
+            }
+          ]
+        },
+        {
+          "name": "6.DEV",
+          "layout": "BSP",
+          "initial_workspace_rules": [
+            {
+              "id": "Code.exe",
+              "kind": "Exe",
+              "matching_strategy": "Equals"
+            },
+            {
+              "id": "Termius.exe",
+              "kind": "Exe",
+              "matching_strategy": "Equals"
+            }
+          ]
+        },
+        {
+          "name": "7.FILES",
+          "layout": "BSP",
+          "initial_workspace_rules": [
+            {
+              "id": "explorer.exe",
+              "kind": "Exe",
+              "matching_strategy": "Equals"
+            }
+          ]
+        },
+        {
+          "name": "8.SYS",
+          "layout": "BSP",
+          "initial_workspace_rules": [
+            {
+              "id": "Settings",
+              "kind": "Title",
+              "matching_strategy": "Equals"
+            },
+            {
+              "id": "WindowsTerminal.exe",
+              "kind": "Exe",
+              "matching_strategy": "Equals"
+            }
+          ]
+        },
+        {
+          "name": "9.MISC",
+          "layout": "BSP"
+        }
+      ]
+    }
+  ]
+}

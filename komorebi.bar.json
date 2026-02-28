@@ -1,0 +1,104 @@
+{
+  "$schema": "https://raw.githubusercontent.com/LGUG2Z/komorebi/v0.1.40/schema.bar.json",
+  "monitor": 0,
+  "font_family": "JetBrains Mono",
+  "widget_spacing": 2,
+  "max_label_width": 200,
+  "height": 33,
+  "padding": {
+    "top": 0,
+    "bottom": 1,
+    "left": 0,
+    "right": 0
+  },
+  "margin": {
+    "top": 0,
+    "bottom": 0,
+    "left": 0,
+    "right": 0
+  },
+  "left_widgets": [
+    {
+      "Komorebi": {
+        "workspaces": {
+          "enable": true,
+          "hide_empty_workspaces": false,
+          "display": "AllIconsAndText"
+        },
+        "layout": {
+          "enable": true,
+          "options": [
+            "BSP",
+            "Columns",
+            "Rows",
+            "Floating"          ]
+        },
+        "focused_window": {
+          "enable": true,
+          "show_icon": true   
+        }
+      }
+    }
+  ],
+  "right_widgets": [
+    {
+      "Update": {
+        "enable": true
+      }
+    },
+    {
+      "Media": {
+        "enable": false
+      }
+    },
+    {
+      "Storage": {
+        "enable": true,
+        "data_refresh_interval": 10,
+        "show_removable_disks": false,
+        "show_read_only_disks": false,
+        "label_prefix": "Text"
+      }
+    },
+    {
+      "Cpu": {
+        "enable": true,
+        "data_refresh_interval": 2,
+        "label_prefix": "Text"
+      }
+    },
+    {
+      "Memory": {
+        "enable": true,
+        "data_refresh_interval": 5,
+        "label_prefix": "Text"
+      }
+    },
+    {
+      "Network": {
+        "enable": true,
+        "show_default_interface": false,
+        "show_activity": true,
+        "show_total_activity": false,
+        "data_refresh_interval": 1
+      }
+    },
+    {
+      "Date": {
+        "enable": false,
+        "format": "DayDateMonthYear"
+      }
+    },
+    {
+      "Time": {
+        "enable": false,
+        "format": "TwentyFourHour"
+      }
+    },
+    {
+      "Battery": {
+        "enable": false
+      }
+    }
+  ]
+}
