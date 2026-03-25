@@ -20,7 +20,7 @@
     "name": "AtelierForest"
   },
   "animation": {
-    "enabled": true,
+    "enabled": false,
     "duration": 150,
     "fps": 60,
     "style": "EaseInSine"
